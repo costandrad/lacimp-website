@@ -29,7 +29,7 @@ SECRET_KEY = 'django-insecure-)j&4v)%o=ea6453p17$tj(=8^%8wl2t%yekjvn84y%s4wx8nm0
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['lacimp.pythonanywhere.com']
+ALLOWED_HOSTS = ['127.0.0.1', 'lacimp.pythonanywhere.com']
 
 
 # Application definition
@@ -133,3 +133,12 @@ MEDIA_ROOT = BASE_DIR / 'media'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# URL para a qual o Django redirecionará após o login (ex: a página inicial)
+LOGIN_REDIRECT_URL = '/' 
+
+# URL para a qual o Django redirecionará se o usuário não tiver permissão
+LOGIN_URL = '/accounts/login/'
+
+# URL para a qual o Django redirecionará após o logout
+LOGOUT_REDIRECT_URL = '/'
