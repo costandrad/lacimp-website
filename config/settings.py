@@ -29,7 +29,7 @@ SECRET_KEY = 'django-insecure-)j&4v)%o=ea6453p17$tj(=8^%8wl2t%yekjvn84y%s4wx8nm0
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['lacimp.pythonanywhere.com']
 
 
 # Application definition
